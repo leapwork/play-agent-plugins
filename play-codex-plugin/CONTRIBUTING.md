@@ -15,8 +15,8 @@ This plugin uses the [Agent Plugins 1.0](https://agent-plugins.org/) format: `pl
 
    The list shows `leapwork` with the repository as its root.
 4. Install the plugin. Run `codex plugin add leapwork-play@leapwork`, or click **+** next to **leapwork-play** in the app's **Plugins** directory. The command prints the installed plugin root under `~/.codex/plugins/cache/leapwork/leapwork-play/`.
-5. Sign in to the plugin's MCP server: `codex mcp login play`. Then run `codex mcp list` and check that `play` (`https://mcp.leapwork.ai/mcp`) is `enabled` with auth `OAuth`.
-6. Turn off any other Leapwork Play MCP servers in `~/.codex/config.toml` (for example dev, QA or localhost ones) by setting `enabled = false` under their `[mcp_servers.<name>]` entries. They expose the same tool names and descriptions as `play`, so the agent picks one of them instead of the plugin's.
+5. Sign in to the plugin's MCP server: `codex mcp login play`. Then run `codex mcp list` and check that `play` (`https://mcp.leapwork.ai/v2/mcp`) is `enabled` with auth `OAuth`.
+6. Turn off any other Leapwork Play MCP servers in `~/.codex/config.toml` (for example dev, QA or localhost ones) by setting `enabled = false` under their `[mcp_servers.<name>]` entries. They expose the same tool names and descriptions as `play`, so the agent picks one of them instead of the plugin's. The `/mcp` server on the same host exposes a different tool set (`play_call_capability`, `play_call_workflow`), so disable it too if it is configured.
 7. Restart the ChatGPT desktop app and start a **new** Codex session, since sessions that were already open keep their old tools. Run `/plugins` to check that Leapwork Play is enabled, then ask `@Leapwork Play create a test case named Login smoke`.
 
 To try a change, reinstall, since Codex runs the cached copy and not your working tree:
