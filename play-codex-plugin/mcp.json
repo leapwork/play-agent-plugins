@@ -3,7 +3,7 @@
   "mcpServers": {
     "play": {
       "type": "streamable-http",
-      "url": "https://mcp.leapwork.ai/mcp"
+      "url": "https://mcp.leapwork.ai/v2/mcp"
     }
   }
 }
