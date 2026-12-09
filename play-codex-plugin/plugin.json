@@ -12,10 +12,10 @@
     "com.openai": {
       "interface": {
         "displayName": "Leapwork Play",
-        "shortDescription": "Run and debug Leapwork tests",
+        "shortDescription": "Build and run Playwright tests",
         "longDescription": "Build, run and fix Playwright-based tests in Leapwork Play without leaving ChatGPT or Codex. Create and record tests, run them and whole runlists, debug failures, build agents, generate test cases from knowledge bases, and manage triggers, with your own Leapwork Play account.",
         "developerName": "Leapwork",
-        "category": "Productivity",
+        "category": "Developer Tools",
         "capabilities": [
           "Find and open test cases, runlists and knowledge bases",
           "Create and edit test cases, runlists and agents",
