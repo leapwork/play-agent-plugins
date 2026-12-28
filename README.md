@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-light-v-c.svg">
-  <img src="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-dark-v-c.svg" alt="Leapwork Play" width="240">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-light-v-c.svg">
+    <img src="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-dark-v-c.svg" alt="Leapwork Play" width="240">
+  </picture>
+</p>
 
 <h1 align="center">Leapwork Play MCP Server</h1>
 
