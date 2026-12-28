@@ -1,9 +1,7 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-light-v-c.svg">
-    <img src="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-dark-v-c.svg" alt="Leapwork Play" width="240">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-light-v-c.svg">
+  <img src="https://raw.githubusercontent.com/leapwork/play-agent-plugins/main/play-claude-plugin/assets/play-logo-dark-v-c.svg" alt="Leapwork Play" width="240">
+</picture>
 
 <h1 align="center">Leapwork Play MCP Server</h1>
 
@@ -104,9 +102,6 @@ Or set up Leapwork Play with your client's own command or configuration:
 | GitHub Copilot CLI | `copilot plugin marketplace add leapwork/play-agent-plugins`, then `copilot plugin install leapwork-play@leapwork` |
 | Claude Code | `/plugin marketplace add leapwork/play-agent-plugins`, then `/plugin install leapwork-play@leapwork`. Run `/mcp` to authenticate if needed |
 | Any other MCP client | Use the server URL `https://mcp.leapwork.ai/mcp` |
-
-> [!TIP]
-> Sign in with your Leapwork Play account in the browser when your client asks. No API key is needed.
 
 Each plugin folder's `README.md` describes what the plugin does in that agent: [Claude Code](play-claude-plugin), [Codex](play-codex-plugin), [GitHub Copilot](play-copilot-plugin), [Cursor](play-cursor-plugin) and [Google Antigravity](play-antigravity-plugin).
 
