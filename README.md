@@ -21,7 +21,7 @@
 <!-- Line 2 · Protocol & access -->
 <p align="center">
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/Model_Context_Protocol-compatible-000000?logo=modelcontextprotocol&amp;logoColor=white" alt="Model Context Protocol compatible"></a>
-  <a href="https://registry.modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP_Registry-io.github.leapwork%2Fplay-000000?logo=modelcontextprotocol&amp;logoColor=white" alt="MCP Registry: io.github.leapwork/play"></a>
+  <a href="https://registry.modelcontextprotocol.io/?q=leapwork"><img src="https://img.shields.io/badge/MCP_Registry-io.github.leapwork%2Fplay-000000?logo=modelcontextprotocol&amp;logoColor=white" alt="MCP Registry: io.github.leapwork/play"></a>
   <a href="https://docs.leapwork.com/leapwork-play/latest/mcp-integrations"><img src="https://img.shields.io/badge/Auth-OAuth-2E8B57" alt="Auth: OAuth"></a>
   <a href="https://docs.leapwork.com/leapwork-play/latest/mcp-integrations"><img src="https://img.shields.io/badge/Transport-Streamable_HTTP-618FA4" alt="Transport: Streamable HTTP"></a>
 </p>
@@ -69,7 +69,7 @@ Pick your AI client below to add Leapwork Play.
       <br><sub>Build and run tests next to your code.</sub>
     </td>
     <td align="center" width="180">
-      <a href="https://vscode.dev/redirect/mcp/install?name=play&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.leapwork.ai%2Fmcp%22%7D">
+      <a href="https://vscode.dev/redirect/mcp/install?name=Leapwork%20Play&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.leapwork.ai%2Fmcp%22%7D">
         <img src="https://img.shields.io/badge/VS_Code-0098FF?style=for-the-badge" alt="Add to VS Code"><br>
         <b>Add to VS Code</b>
       </a>
@@ -100,7 +100,7 @@ Or set up Leapwork Play with your client's own command or configuration:
 | Codex Desktop / ChatGPT | **Plugins** → search for **Leapwork Play** → **Install**, or open the [Leapwork Play plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b129898b1288191a4c262e9213105a6) |
 | Codex CLI | `codex plugin marketplace add leapwork/play-agent-plugins`, then `codex plugin add leapwork-play@leapwork` |
 | Google Antigravity | **Customizations → Marketplace** → search for **Leapwork Play** → **Add**, or run `agy plugin install leapwork-play@antigravity-plugins-partners` |
-| VS Code / GitHub Copilot | Add `"play": { "type": "http", "url": "https://mcp.leapwork.ai/mcp" }` under `servers` in `.vscode/mcp.json`, then use Copilot Chat in **Agent** mode |
+| VS Code / GitHub Copilot | Add `"Leapwork Play": { "type": "http", "url": "https://mcp.leapwork.ai/mcp" }` under `servers` in `.vscode/mcp.json`, then use Copilot Chat in **Agent** mode |
 | GitHub Copilot CLI | `copilot plugin marketplace add leapwork/play-agent-plugins`, then `copilot plugin install leapwork-play@leapwork` |
 | Claude Code | `/plugin marketplace add leapwork/play-agent-plugins`, then `/plugin install leapwork-play@leapwork`. Run `/mcp` to authenticate if needed |
 | Any other MCP client | Use the server URL `https://mcp.leapwork.ai/mcp` |
